@@ -1,0 +1,32 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+id_rsa
+id_rsa.*
+secrets.local.*
+
+# ---- Maven ----
+.DS_Store
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Don't ignore the Maven wrapper jar
+!/.mvn/wrapper/maven-wrapper.jar
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.iml
+*.swp
+Thumbs.db
